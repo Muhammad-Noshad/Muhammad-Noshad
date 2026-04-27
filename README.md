@@ -1,4 +1,4 @@
-# Muhammad Noshad
+<h1 align="center">Muhammad Noshad</h1>
 
 <p align="center">
   <a href="https://muhammad-noshad.vercel.app/">
@@ -51,16 +51,16 @@ I build full-stack web products with a focus on practical business impact, clean
 
 ## Featured Projects
 
-| Project | What I Built | Stack | Link |
-|---|---|---|---|
-| INFNX | Multi-role trading intelligence platform for portfolio, orders, watchlists, and analytics | Next.js, Node.js, MongoDB | [infnx.io](https://infnx.io/) |
-| Plan It Genie | Field-service operations platform with dispatch, reminders, route optimization, payments, and reporting | MERN, Maps/Route APIs | [planitgenie.co.uk](https://planitgenie.co.uk/) |
-| DermAI | AI dermatology SaaS with secure image analysis, approval-based onboarding, and subscriptions | Next.js, Node.js, Stripe | [dermai.co.uk](https://dermai.co.uk/) |
-| Sesion Tactica | Online football learning platform with personalized progress and subscription workflows | MERN, Stripe | [sesiontactica.com](https://sesiontactica.com/) |
-| SSMasters | Queue-driven email verification platform with API access, workers, and admin analytics | Node.js, Express, MongoDB | [ssmasters.com](https://ssmasters.com/) |
-| Lead Scraper Platform | OAuth-based GoHighLevel sync engine with queued ingestion for cleaner CRM data operations | Node.js, Queues, OAuth | [crm-legacy.com](https://crm-legacy.com/) |
-| Fire Flick Solutions | Full React business website with structured services/products and map-enabled contact flows | React, JavaScript | [fireflicksolutions.com](https://fireflicksolutions.com/) |
-| Swoogo Plugin | Swoogo-integrated image generation flow with secure backend validation and token caching | React, Node.js, APIs | Private client delivery |
+| Project | What I Built | Stack |
+|---|---|---|
+| INFNX | Multi-role trading intelligence platform for portfolio, orders, watchlists, and analytics | Next.js, Node.js, MongoDB |
+| Plan It Genie | Field-service operations platform with dispatch, reminders, route optimization, payments, and reporting | MERN, Maps/Route APIs |
+| DermAI | AI dermatology SaaS with secure image analysis, approval-based onboarding, and subscriptions | Next.js, Node.js, Stripe |
+| Sesion Tactica | Online football learning platform with personalized progress and subscription workflows | MERN, Stripe |
+| SSMasters | Queue-driven email verification platform with API access, workers, and admin analytics | Node.js, Express, MongoDB |
+| Lead Scraper Platform | OAuth-based GoHighLevel sync engine with queued ingestion for cleaner CRM data operations | Node.js, Queues, OAuth |
+| Fire Flick Solutions | Full React business website with structured services/products and map-enabled contact flows | React, JavaScript |
+| Swoogo Plugin | Swoogo-integrated image generation flow with secure backend validation and token caching | React, Node.js, APIs |
 
 ## Personal Projects
 
